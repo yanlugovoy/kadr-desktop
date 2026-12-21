@@ -22,3 +22,9 @@
 *.jpg
 *.png
 language.txt
+
+# Explicit documentation images only
+!/docs/images/
+!/docs/images/icon.png
+!/docs/images/selection.png
+!/docs/images/grid.png

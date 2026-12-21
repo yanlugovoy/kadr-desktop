@@ -56,3 +56,5 @@ fs.copyFileSync(ff + '/bin/ffmpeg.exe', target + '/ffmpeg.exe');
 fs.copyFileSync(ff + '/LICENSE', target + '/licenses/FFmpeg-GPLv3.txt');
 fs.copyFileSync(ff + '/README.txt', target + '/licenses/FFmpeg-build.txt');
 fs.copyFileSync('README.md', target + '/README.md');
+fs.copyFileSync('CHANGELOG.md', target + '/CHANGELOG.md');
+fs.cpSync('docs', target + '/docs', { recursive: true });

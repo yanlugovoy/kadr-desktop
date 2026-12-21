@@ -20,4 +20,6 @@ npm.cmd run build
 if ($LASTEXITCODE) { throw 'React build failed' }
 node compile.cjs
 if ($LASTEXITCODE) { throw 'Windows build failed' }
-Compress-Archive -Path out/Kadr -DestinationPath out/Kadr-4.0-Windows-x64.zip -Force
+$version = (Get-Content package.json -Raw | ConvertFrom-Json).version
+if ($version -notmatch '^\d+\.\d+\.\d+$') { throw 'Invalid package version' }
+Compress-Archive -Path out/Kadr -DestinationPath "out/Kadr-$version-Windows-x64.zip" -Force
