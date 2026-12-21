@@ -1,0 +1,450 @@
+{
+  "Кадр": [
+    "Frame",
+    "Fotograma"
+  ],
+  "Момент в видео": [
+    "Video position",
+    "Posición del vídeo"
+  ],
+  "−0,1 с": [
+    "−0.1 s",
+    "−0,1 s"
+  ],
+  "+0,1 с": [
+    "+0.1 s",
+    "+0,1 s"
+  ],
+  "Отмена": [
+    "Cancel",
+    "Cancelar"
+  ],
+  "Применить": [
+    "Apply",
+    "Aplicar"
+  ],
+  "кадр/с": [
+    "fps",
+    "fps"
+  ],
+  "Изображение": [
+    "Image",
+    "Imagen"
+  ],
+  "из": [
+    "of",
+    "de"
+  ],
+  "МБ": [
+    "MB",
+    "MB"
+  ],
+  "Закрыть": [
+    "Close",
+    "Cerrar"
+  ],
+  "Предпросмотр": [
+    "Preview",
+    "Vista previa"
+  ],
+  "Назад": [
+    "Previous",
+    "Anterior"
+  ],
+  "Вперёд": [
+    "Next",
+    "Siguiente"
+  ],
+  "Сохранить": [
+    "Save",
+    "Guardar"
+  ],
+  "Пауза": [
+    "Pause",
+    "Pausa"
+  ],
+  "Пуск": [
+    "Play",
+    "Reproducir"
+  ],
+  "PNG · без потерь": [
+    "PNG · lossless",
+    "PNG · sin pérdida"
+  ],
+  "JPEG · качество 94%": [
+    "JPEG · 94% quality",
+    "JPEG · calidad del 94 %"
+  ],
+  "GIF · анимация": [
+    "GIF · animated",
+    "GIF · animado"
+  ],
+  "Отбор кадров": [
+    "Frame selection",
+    "Selección de fotogramas"
+  ],
+  "Способ отбора": [
+    "Sampling method",
+    "Método de selección"
+  ],
+  "Равномерно по отрезку": [
+    "Evenly spaced",
+    "Intervalos uniformes"
+  ],
+  "По смене сцен": [
+    "Scene changes",
+    "Cambios de escena"
+  ],
+  "Если смен сцен мало, добавим кадры из длинных промежутков.": [
+    "Extra frames fill the longest gaps between scenes.",
+    "Se añadirán fotogramas en los intervalos más largos entre escenas."
+  ],
+  "Количество кадров": [
+    "Number of frames",
+    "Número de fotogramas"
+  ],
+  "Экспорт": [
+    "Export",
+    "Exportar"
+  ],
+  "Размещение": [
+    "Layout",
+    "Distribución"
+  ],
+  "Отдельные кадры": [
+    "Individual frames",
+    "Fotogramas individuales"
+  ],
+  "Сетки": [
+    "Grids",
+    "Cuadrículas"
+  ],
+  "Длинная сторона кадра": [
+    "Longest edge per frame",
+    "Lado mayor de cada fotograma"
+  ],
+  "До": [
+    "Up to",
+    "Hasta"
+  ],
+  "пикселей": [
+    "pixels",
+    "píxeles"
+  ],
+  "Исходный размер": [
+    "Original size",
+    "Tamaño original"
+  ],
+  "Формат файлов": [
+    "File format",
+    "Formato de archivo"
+  ],
+  "Скорость анимации": [
+    "Animation speed",
+    "Velocidad de animación"
+  ],
+  "Зацикленная анимация с равными интервалами.": [
+    "Loops at a constant frame rate.",
+    "Se repite a velocidad constante."
+  ],
+  "Время под каждым кадром": [
+    "Time below each frame",
+    "Tiempo bajo cada fotograma"
+  ],
+  "Кадров —": [
+    "Frames —",
+    "Fotogramas —"
+  ],
+  "с": [
+    "s",
+    "s"
+  ],
+  "Изображений —": [
+    "Images —",
+    "Imágenes —"
+  ],
+  "пикс.": [
+    "px",
+    "px"
+  ],
+  "В конце останутся пустые ячейки.": [
+    "The last grid will have empty cells.",
+    "Quedarán celdas vacías al final."
+  ],
+  "Номер изображения": [
+    "Image number",
+    "Número de imagen"
+  ],
+  "Сетка": [
+    "Grid",
+    "Cuadrícula"
+  ],
+  "Посмотреть GIF": [
+    "Preview GIF",
+    "Ver GIF"
+  ],
+  "Скопировать в буфер": [
+    "Copy to clipboard",
+    "Copiar al portapapeles"
+  ],
+  "В буфере обмена может сохраняться история изображений.": [
+    "Clipboard history may retain images.",
+    "El historial del portapapeles puede conservar imágenes."
+  ],
+  "Конец фрагмента": [
+    "Clip end",
+    "Fin del fragmento"
+  ],
+  "Начало фрагмента": [
+    "Clip start",
+    "Inicio del fragmento"
+  ],
+  "Введи время в формате 03:00 или 01:03:00.500.": [
+    "Use 03:00 or 01:03:00.500.",
+    "Usa 03:00 o 01:03:00.500."
+  ],
+  "Длительность видео —": [
+    "Video duration —",
+    "Duración del vídeo —"
+  ],
+  "Начало должно быть раньше конца.": [
+    "Start must be before end.",
+    "El inicio debe ser anterior al final."
+  ],
+  "Конец": [
+    "End",
+    "Fin"
+  ],
+  "Начало": [
+    "Start",
+    "Inicio"
+  ],
+  "Фрагмент видео": [
+    "Video range",
+    "Fragmento de vídeo"
+  ],
+  "Весь ролик": [
+    "Entire video",
+    "Vídeo completo"
+  ],
+  "Видеоплеер": [
+    "Video player",
+    "Reproductor"
+  ],
+  "Начало здесь": [
+    "Set start here",
+    "Inicio aquí"
+  ],
+  "Конец здесь": [
+    "Set end here",
+    "Fin aquí"
+  ],
+  "Длительность": [
+    "Duration",
+    "Duración"
+  ],
+  "Повторный отбор заменит ручные правки.": [
+    "Resampling replaces your edits.",
+    "Al repetir se perderán los ajustes manuales."
+  ],
+  "Кадров в выборке —": [
+    "Frames to extract —",
+    "Fotogramas a extraer —"
+  ],
+  "Отобрать заново": [
+    "Resample",
+    "Repetir selección"
+  ],
+  "Отобрать кадры": [
+    "Extract frames",
+    "Extraer fotogramas"
+  ],
+  "Не найден ffmpeg.exe. Распакуй архив целиком.": [
+    "Missing ffmpeg.exe. Extract the entire archive.",
+    "Falta ffmpeg.exe. Extrae todo el archivo."
+  ],
+  "FFmpeg не смог прочитать видео. Проверь файл и кодек.": [
+    "FFmpeg could not read the video. Check the file and codec.",
+    "FFmpeg no pudo leer el vídeo. Comprueba el archivo y el códec."
+  ],
+  "Запусти Kadr.exe с актуальной версией WebView2.": [
+    "Run Kadr.exe with an up-to-date WebView2 Runtime.",
+    "Ejecuta Kadr.exe con WebView2 actualizado."
+  ],
+  "Неверный размер кадра GIF.": [
+    "Invalid GIF frame size.",
+    "Tamaño de fotograma GIF no válido."
+  ],
+  "Раскадровка видео": [
+    "Video contact sheets",
+    "Hojas de contactos de vídeo"
+  ],
+  "Язык": [
+    "Language",
+    "Idioma"
+  ],
+  "Локальный режим": [
+    "Local mode",
+    "Modo local"
+  ],
+  "Очистить": [
+    "Clear",
+    "Limpiar"
+  ],
+  "Видео обрабатывается на этом компьютере. Приложение не отправляет файлы в сеть и не ведёт список открытых видео.": [
+    "Videos are processed on this computer. Kadr does not upload files or keep a list of opened videos.",
+    "Los vídeos se procesan en este equipo. Kadr no sube archivos ni guarda una lista de vídeos abiertos."
+  ],
+  "FFmpeg читает кадры из оригинала. Предпросмотр FFmpeg идёт без звука с частотой до 12 кадров в секунду.": [
+    "FFmpeg reads frames from the original. Its preview is silent and runs at up to 12 fps.",
+    "FFmpeg lee los fotogramas del original. La vista previa se reproduce sin sonido a un máximo de 12 fps."
+  ],
+  "При выходе Кадр пытается удалить временный профиль WebView2. После сбоя могут остаться временные данные. Очистка не удаляет экспортированные файлы и историю буфера обмена.": [
+    "Kadr tries to remove its temporary WebView2 profile on exit. A crash may leave data behind. Clearing the video keeps exports and clipboard history intact.",
+    "Al salir, Kadr intenta borrar el perfil temporal de WebView2. Si se produce un fallo, pueden quedar datos. Limpiar el vídeo no borra los archivos exportados ni el historial del portapapeles."
+  ],
+  "Выбрано": [
+    "Selected",
+    "Seleccionados"
+  ],
+  "Выбрать все": [
+    "Select all",
+    "Seleccionar todo"
+  ],
+  "Снять выбор": [
+    "Deselect all",
+    "Deseleccionar todo"
+  ],
+  "Изменить момент": [
+    "Adjust time",
+    "Ajustar tiempo"
+  ],
+  "Нажми на миниатюру, чтобы изменить момент. Сними галочку, чтобы исключить кадр.": [
+    "Click a thumbnail to change the time. Uncheck a frame to exclude it.",
+    "Haz clic en una miniatura para cambiar el momento. Desmarca un fotograma para excluirlo."
+  ],
+  "Подготовка…": [
+    "Preparing…",
+    "Preparando…"
+  ],
+  "Операция отменена.": [
+    "Cancelled.",
+    "Operación cancelada."
+  ],
+  "Ошибка обработки видео.": [
+    "Video processing failed.",
+    "Error al procesar el vídeo."
+  ],
+  "Выбери одно видео.": [
+    "Choose one video.",
+    "Elige un solo vídeo."
+  ],
+  "Отменить": [
+    "Cancel",
+    "Cancelar"
+  ],
+  "Перетащи видео сюда": [
+    "Drop a video here",
+    "Arrastra un vídeo aquí"
+  ],
+  "Или выбери файл на компьютере": [
+    "Or open a file from your computer",
+    "O elige un archivo del equipo"
+  ],
+  "Выбрать видео": [
+    "Open video",
+    "Abrir vídeo"
+  ],
+  "MP4, MP4V, AVI, MKV, MOV, WebM и другие форматы": [
+    "MP4, MP4V, AVI, MKV, MOV, WebM and more",
+    "MP4, MP4V, AVI, MKV, MOV, WebM y más"
+  ],
+  "FFmpeg · без звука": [
+    "FFmpeg · muted",
+    "FFmpeg · sin sonido"
+  ],
+  "Заменить": [
+    "Replace",
+    "Cambiar"
+  ],
+  "Открыть через FFmpeg": [
+    "Open with FFmpeg",
+    "Abrir con FFmpeg"
+  ],
+  "Изображение скопировано. Вставь его в чат сочетанием Ctrl + V.": [
+    "Image copied. Paste with Ctrl + V.",
+    "Imagen copiada. Pégala con Ctrl + V."
+  ],
+  "Отпусти видео здесь": [
+    "Drop video here",
+    "Suelta el vídeo aquí"
+  ],
+  "Браузер не смог прочитать видео.": [
+    "The player could not read the video.",
+    "El reproductor no pudo leer el vídeo."
+  ],
+  "Время ожидания видео истекло.": [
+    "Video loading timed out.",
+    "Se agotó el tiempo de espera del vídeo."
+  ],
+  "Файл не содержит доступной видеодорожки.": [
+    "No readable video track.",
+    "No hay una pista de vídeo legible."
+  ],
+  "Проверка видео…": [
+    "Checking video…",
+    "Comprobando vídeo…"
+  ],
+  "Чтение через FFmpeg…": [
+    "Reading with FFmpeg…",
+    "Leyendo con FFmpeg…"
+  ],
+  "Момент находится вне отрезка.": [
+    "Time is outside the clip.",
+    "El momento queda fuera del fragmento."
+  ],
+  "Кадры ·": [
+    "Frames ·",
+    "Fotogramas ·"
+  ],
+  "Не хватает памяти. Выбери меньший размер.": [
+    "Out of memory. Choose a smaller size.",
+    "Memoria insuficiente. Elige un tamaño menor."
+  ],
+  "Не удалось создать изображение. Уменьши размер кадра.": [
+    "Image creation failed. Reduce frame size.",
+    "No se pudo crear la imagen. Reduce el tamaño."
+  ],
+  "Сборка GIF ·": [
+    "Encoding GIF ·",
+    "Creando GIF ·"
+  ],
+  "Выбери хотя бы один кадр.": [
+    "Select at least one frame.",
+    "Selecciona al menos un fotograma."
+  ],
+  "Для GIF нужны хотя бы два кадра.": [
+    "Select at least two frames for a GIF.",
+    "Selecciona al menos dos fotogramas para el GIF."
+  ],
+  "Уменьши размер или количество кадров.": [
+    "Reduce the size or number of frames.",
+    "Reduce el tamaño o el número de fotogramas."
+  ],
+  "Архив превышает 384 МБ. Уменьши размер или выбери JPEG.": [
+    "ZIP exceeds 384 MB. Reduce the size or use JPEG.",
+    "El ZIP supera los 384 MB. Reduce el tamaño o usa JPEG."
+  ],
+  "Сборка архива…": [
+    "Creating ZIP…",
+    "Creando ZIP…"
+  ],
+  "Копирование недоступно. Сохрани файл на диск.": [
+    "Copy unavailable. Save to disk.",
+    "No se puede copiar. Guarda el archivo en disco."
+  ],
+  "Поиск сцен ·": [
+    "Detecting scenes ·",
+    "Buscando escenas ·"
+  ]
+}

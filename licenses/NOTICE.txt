@@ -1,0 +1,12 @@
+React, React DOM 19.2.4 and Scheduler, MIT. See the accompanying license files.
+https://github.com/facebook/react/tree/v19.2.4
+
+The Windows package includes Microsoft WebView2 SDK redistributable components
+1.0.2903.40. See WebView2-LICENSE.txt and WebView2-NOTICE.txt in that package.
+https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.2903.40
+
+FFmpeg 9.1 essentials is an unmodified standalone executable by Gyan Doshi,
+invoked as a separate program. See FFmpeg-GPLv3.txt and FFmpeg-build.txt.
+Build and source information at https://www.gyan.dev/ffmpeg/builds/
+Source revision https://github.com/FFmpeg/FFmpeg/tree/74e4393595
+https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.1-essentials_build.zip

@@ -1,0 +1,41 @@
+name: Windows portable
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  portable:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Build Windows x64
+        shell: pwsh
+        run: ./build.ps1
+      - name: Test decoder and desktop window
+        shell: pwsh
+        run: |
+          $env:PATH = "$PWD/out/Kadr;$env:PATH"
+          ffmpeg -v error -f lavfi -i testsrc2=size=320x180:rate=10 -t 3 -c:v mpeg4 -vtag mp4v build/test.mp4
+          if ($LASTEXITCODE) { throw 'Video generation failed' }
+          dotnet run --project tests/DecoderTest.csproj -- build/test.mp4
+          if ($LASTEXITCODE) { throw 'Frame decoding failed' }
+          $app = Start-Process out/Kadr/Kadr.exe -ArgumentList '--self-test' -PassThru
+          if (!$app.WaitForExit(45000)) { $app.Kill(); throw 'Desktop launch timed out' }
+          if ($app.ExitCode -ne 0) { throw 'Desktop launch failed' }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Kadr-Windows-x64
+          path: out/Kadr-4.0-Windows-x64.zip
+          compression-level: 0

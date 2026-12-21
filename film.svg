@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 370 176" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="sky" x2="0" y2="1">
+                                <stop stop-color="#745579"/>
+                                <stop offset=".45" stop-color="#e28c78"/>
+                                <stop offset=".7" stop-color="#ffd296"/>
+                                <stop offset="1" stop-color="#bd7168"/>
+                            </linearGradient>
+                            <linearGradient id="water" x2="0" y2="1">
+                                <stop stop-color="#faac7e"/>
+                                <stop offset="1" stop-color="#765377"/>
+                            </linearGradient>
+                            <g id="scene">
+                                <rect x="-7" y="-7" width="198" height="130" rx="9" fill="#242329" stroke="#65606b"/>
+                                <path fill="url(#sky)" d="M0 0h184v116H0z"/>
+                                <circle cx="113" cy="58" r="20" fill="#ffdfa1"/>
+                                <path fill="#a6646e" d="M0 49l26 7 11 6 22-4 18 11 27-4 20 5 27-14 33-4v41H0z"/>
+                                <path fill="url(#water)" d="M0 72h184v44H0z"/>
+                                <path fill="#ffce91" d="M96 73h33l-14 2 9 2-23 1 14 2-21 1 18 2-9 2 26 1-14 1 4 2-23-1 7-3-15-3 15-3-6-3 13-1zM104 93h21l-25 2zM87 102h35l-18 2z"/>
+                                <path fill="#594360" d="M0 41l12 9 24 4 17 10 15 3 19 10H0zM184 40l-27 21-10 3-6 7-22 4h65z"/>
+                                <path fill="#312e48" d="M0 55l20 8 9 11 24 6 16 6-69 4zM184 56l-13 9-6 9-26 8 45-1z"/>
+                                <path fill="#201e33" d="M0 75l20 10 12 13 32 9 10 9H0zM184 76l-14 7-16 17-28 16h58z"/>
+                                <path d="M77 36q4 0 6 3 1-4 6-5m-24 13q3 0 5 2 1-3 5-4" fill="none" stroke="#52384e" stroke-width="1.5"/>
+                            </g>
+                        </defs>
+                        <g opacity=".64">
+                            <use href="#scene" transform="translate(22 46) rotate(-13 92 58) scale(.85)"/>
+                            <use href="#scene" transform="translate(191 40) rotate(13 92 58) scale(.85)"/>
+                        </g>
+                        <use href="#scene" transform="translate(93 23)"/>
+                    </svg>
